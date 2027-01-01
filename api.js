@@ -4,7 +4,7 @@ export const libraryBooks = [
   {
     id: 1,
     title: 'Java Programming',
-    author: 'Liam Carter',
+    author: 'Liam Carter', 
     category: 'Programming',
     rating: 4.8,
     availability: 'Available',
